@@ -1,0 +1,52 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Copyrighted or local-only source material and anything derived from it
+data/raw/
+data/processed/
+data/index/
+data/curated/papers/
+# Quote examination questions
+data/curated/eval/
+# Private: names the reviewer and refers to local content
+data/curated/reviews.json
+
+# Local database
+.pg/
+
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Logs
+*.log
+logs/
+.vscode/
+.claude/
+Thumbs.db
+desktop.ini
+
+# Review sheets containing pages from third-party papers and books
+teacher_review/
+
+# Private chat histories (not part of the project)
+PaperWise_Chat_History*.md
+
+# Redesign mockups (demo only)
+ui-demo/
+
+# Personal study aids (kept on this computer, not part of the project)
+docs/INVENTORY.md
+docs/LEARNING_ROADMAP.md
+
+# Presentation, scripts and slides for talks (not needed to run the project)
+presentation/

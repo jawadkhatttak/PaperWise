@@ -1,0 +1,411 @@
+{
+  "_note": "Section structure, marks and chapter distribution come from the BISE Peshawar Tables of Specification. Timing (20 min + 2 h 40 min) comes from the model papers. The 2021-2024 printed papers show 15 min + 2 h 45 min.",
+  "templates": [
+    {
+      "key": "bisep-chemistry-9",
+      "name": "BISE Peshawar Chemistry, Class 9 (SLO pattern)",
+      "class": 9,
+      "subject": "chemistry",
+      "curriculum": "NC-2006",
+      "verified": true,
+      "verification_note": "From the official 2022-23 Table of Specification and model paper. No newer Class 9 Chemistry specification was found on bisep.edu.pk.",
+      "source_file": "official/c9_tos_2023.pdf",
+      "total_marks": 65,
+      "sections": [
+        {
+          "code": "A",
+          "title": "Multiple choice questions",
+          "type": "mcq",
+          "minutes": 20,
+          "marks_each": 1,
+          "set": 12,
+          "attempt": 12,
+          "chapters": {
+            "1": 2,
+            "2": 1,
+            "3": 1,
+            "4": 2,
+            "5": 1,
+            "6": 2,
+            "7": 2,
+            "8": 1
+          }
+        },
+        {
+          "code": "B",
+          "title": "Short questions",
+          "type": "short",
+          "minutes": 160,
+          "marks_each": 4,
+          "set": 11,
+          "attempt": 8,
+          "chapters": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 2,
+            "5": 1,
+            "6": 2,
+            "7": 2,
+            "8": 1
+          }
+        },
+        {
+          "code": "C",
+          "title": "Long questions",
+          "type": "long",
+          "marks_each": 7,
+          "set": 4,
+          "attempt": 3,
+          "questions": [
+            [
+              {
+                "chapter": 1,
+                "marks": 3
+              },
+              {
+                "chapter": 2,
+                "marks": 4
+              }
+            ],
+            [
+              {
+                "chapter": 3,
+                "marks": 3
+              },
+              {
+                "chapter": 4,
+                "marks": 4
+              }
+            ],
+            [
+              {
+                "chapter": 5,
+                "marks": 3
+              },
+              {
+                "chapter": 6,
+                "marks": 4
+              }
+            ],
+            [
+              {
+                "chapter": 7,
+                "marks": 4
+              },
+              {
+                "chapter": 8,
+                "marks": 3
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bisep-chemistry-10",
+      "name": "BISE Peshawar Chemistry, Class 10 (SLO pattern)",
+      "class": 10,
+      "subject": "chemistry",
+      "curriculum": "NC-2006",
+      "verified": true,
+      "verification_note": "From the official 2024 Table of Specification and model paper. How parts are paired into long questions follows the specification totals; the pairing itself is a PaperWise choice.",
+      "source_file": "official/c10_tos_2024.pdf",
+      "total_marks": 65,
+      "sections": [
+        {
+          "code": "A",
+          "title": "Multiple choice questions",
+          "type": "mcq",
+          "minutes": 20,
+          "marks_each": 1,
+          "set": 12,
+          "attempt": 12,
+          "chapters": {
+            "9": 1,
+            "10": 1,
+            "11": 2,
+            "12": 1,
+            "13": 1,
+            "14": 2,
+            "15": 2,
+            "16": 2
+          }
+        },
+        {
+          "code": "B",
+          "title": "Short questions",
+          "type": "short",
+          "minutes": 160,
+          "marks_each": 4,
+          "set": 11,
+          "attempt": 8,
+          "chapters": {
+            "9": 1,
+            "10": 1,
+            "11": 2,
+            "12": 1,
+            "13": 2,
+            "14": 1,
+            "15": 1,
+            "16": 2
+          }
+        },
+        {
+          "code": "C",
+          "title": "Long questions",
+          "type": "long",
+          "marks_each": 7,
+          "set": 4,
+          "attempt": 3,
+          "questions": [
+            [
+              {
+                "chapter": 9,
+                "marks": 3
+              },
+              {
+                "chapter": 11,
+                "marks": 4
+              }
+            ],
+            [
+              {
+                "chapter": 10,
+                "marks": 3
+              },
+              {
+                "chapter": 12,
+                "marks": 4
+              }
+            ],
+            [
+              {
+                "chapter": 13,
+                "marks": 3
+              },
+              {
+                "chapter": 14,
+                "marks": 4
+              }
+            ],
+            [
+              {
+                "chapter": 15,
+                "marks": 4
+              },
+              {
+                "chapter": 16,
+                "marks": 3
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bisep-physics-9",
+      "name": "BISE Peshawar Physics, Class 9 (SLO pattern)",
+      "class": 9,
+      "subject": "physics",
+      "curriculum": "NC-2006",
+      "verified": true,
+      "verification_note": "From the official 2022-23 Table of Specification. The model paper of the same year draws its long questions from other chapters; the specification is followed here.",
+      "source_file": "official/p9_tos_2023.pdf",
+      "total_marks": 65,
+      "sections": [
+        {
+          "code": "A",
+          "title": "Multiple choice questions",
+          "type": "mcq",
+          "minutes": 20,
+          "marks_each": 1,
+          "set": 12,
+          "attempt": 12,
+          "chapters": {
+            "1": 1,
+            "2": 1,
+            "3": 2,
+            "4": 2,
+            "5": 1,
+            "6": 2,
+            "7": 1,
+            "8": 1,
+            "9": 1
+          }
+        },
+        {
+          "code": "B",
+          "title": "Short questions",
+          "type": "short",
+          "minutes": 160,
+          "marks_each": 4,
+          "set": 11,
+          "attempt": 8,
+          "chapters": {
+            "1": 1,
+            "2": 1,
+            "3": 2,
+            "4": 2,
+            "5": 1,
+            "6": 2,
+            "7": 1,
+            "9": 1
+          }
+        },
+        {
+          "code": "C",
+          "title": "Long questions",
+          "type": "long",
+          "marks_each": 7,
+          "set": 4,
+          "attempt": 3,
+          "questions": [
+            [
+              {
+                "chapter": 2,
+                "marks": 3
+              },
+              {
+                "chapter": 2,
+                "marks": 4
+              }
+            ],
+            [
+              {
+                "chapter": 5,
+                "marks": 3
+              },
+              {
+                "chapter": 5,
+                "marks": 4
+              }
+            ],
+            [
+              {
+                "chapter": 7,
+                "marks": 3
+              },
+              {
+                "chapter": 7,
+                "marks": 4
+              }
+            ],
+            [
+              {
+                "chapter": 8,
+                "marks": 3
+              },
+              {
+                "chapter": 8,
+                "marks": 4
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bisep-physics-10",
+      "name": "BISE Peshawar Physics, Class 10 (SLO pattern)",
+      "class": 10,
+      "subject": "physics",
+      "curriculum": "NC-2006",
+      "verified": true,
+      "verification_note": "From the official 2024 Table of Specification and model paper.",
+      "source_file": "official/p10_tos_2024.pdf",
+      "total_marks": 65,
+      "sections": [
+        {
+          "code": "A",
+          "title": "Multiple choice questions",
+          "type": "mcq",
+          "minutes": 20,
+          "marks_each": 1,
+          "set": 12,
+          "attempt": 12,
+          "chapters": {
+            "10": 2,
+            "11": 1,
+            "12": 2,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "18": 2
+          }
+        },
+        {
+          "code": "B",
+          "title": "Short questions",
+          "type": "short",
+          "minutes": 160,
+          "marks_each": 4,
+          "set": 11,
+          "attempt": 8,
+          "chapters": {
+            "11": 2,
+            "12": 1,
+            "13": 1,
+            "14": 2,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "18": 2
+          }
+        },
+        {
+          "code": "C",
+          "title": "Long questions",
+          "type": "long",
+          "marks_each": 7,
+          "set": 4,
+          "attempt": 3,
+          "questions": [
+            [
+              {
+                "chapter": 10,
+                "marks": 4
+              },
+              {
+                "chapter": 10,
+                "marks": 3
+              }
+            ],
+            [
+              {
+                "chapter": 12,
+                "marks": 4
+              },
+              {
+                "chapter": 12,
+                "marks": 3
+              }
+            ],
+            [
+              {
+                "chapter": 13,
+                "marks": 4
+              },
+              {
+                "chapter": 13,
+                "marks": 3
+              }
+            ],
+            [
+              {
+                "chapter": 15,
+                "marks": 4
+              },
+              {
+                "chapter": 15,
+                "marks": 3
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1215 @@
+{
+  "subjects": [
+    {
+      "code": "chemistry",
+      "name": "Chemistry",
+      "is_active": true
+    },
+    {
+      "code": "physics",
+      "name": "Physics",
+      "is_active": true
+    }
+  ],
+  "classes": [
+    {
+      "level": 9,
+      "name": "Class 9"
+    },
+    {
+      "level": 10,
+      "name": "Class 10"
+    }
+  ],
+  "curriculum_versions": [
+    {
+      "code": "NC-2006",
+      "name": "National Curriculum 2006",
+      "is_default": true,
+      "effective_from_year": 2006,
+      "effective_to_year": 2027,
+      "note": "Basis of the KPTBB Chemistry and Physics textbooks and of the BISE Peshawar SLO documents used for the 2026-27 session."
+    },
+    {
+      "code": "NCP-2026-KP",
+      "name": "National Curriculum of Pakistan 2026 (KP adoption)",
+      "is_default": false,
+      "effective_from_year": 2027,
+      "effective_to_year": null,
+      "note": "Reported by news sites as adopted by DCTE KP from academic year 2027. Official notification and syllabus not yet reviewed; no content is loaded."
+    }
+  ],
+  "syllabi": [
+    {
+      "curriculum": "NC-2006",
+      "subject": "chemistry",
+      "document": {
+        "file": "official/curriculum_chem_slos_2024.pdf",
+        "title": "Chemistry curriculum IX-X with SLOs (BISE Peshawar copy of National Curriculum 2006)",
+        "url": "https://bisep.edu.pk/downloads/ssc/ModelPapers2024/Curriculum_of_Chemistry_IX-X_along_with_SLOs.pdf",
+        "publisher": "Ministry of Education, Government of Pakistan; distributed by BISE Peshawar"
+      },
+      "chapters": [
+        {
+          "class": 9,
+          "number": 1,
+          "title": "Fundamentals of Chemistry",
+          "weight": 10
+        },
+        {
+          "class": 9,
+          "number": 2,
+          "title": "Structure of Atoms",
+          "weight": 10
+        },
+        {
+          "class": 9,
+          "number": 3,
+          "title": "Periodic Table and Periodicity of Properties",
+          "weight": 10
+        },
+        {
+          "class": 9,
+          "number": 4,
+          "title": "Structure of Molecules",
+          "weight": 16
+        },
+        {
+          "class": 9,
+          "number": 5,
+          "title": "Physical States of Matter",
+          "weight": 10
+        },
+        {
+          "class": 9,
+          "number": 6,
+          "title": "Solutions",
+          "weight": 14
+        },
+        {
+          "class": 9,
+          "number": 7,
+          "title": "Electrochemistry",
+          "weight": 20
+        },
+        {
+          "class": 9,
+          "number": 8,
+          "title": "Chemical Reactivity",
+          "weight": 10
+        },
+        {
+          "class": 10,
+          "number": 9,
+          "title": "Chemical Equilibrium",
+          "weight": 10
+        },
+        {
+          "class": 10,
+          "number": 10,
+          "title": "Acids, Bases and Salts",
+          "weight": 10
+        },
+        {
+          "class": 10,
+          "number": 11,
+          "title": "Organic Chemistry",
+          "weight": 16
+        },
+        {
+          "class": 10,
+          "number": 12,
+          "title": "Hydrocarbons",
+          "weight": 10
+        },
+        {
+          "class": 10,
+          "number": 13,
+          "title": "Biochemistry",
+          "weight": 14
+        },
+        {
+          "class": 10,
+          "number": 14,
+          "title": "Environmental Chemistry I: The Atmosphere",
+          "weight": 12
+        },
+        {
+          "class": 10,
+          "number": 15,
+          "title": "Environmental Chemistry II: Water",
+          "weight": 12
+        },
+        {
+          "class": 10,
+          "number": 16,
+          "title": "Chemical Industries",
+          "weight": 16
+        }
+      ]
+    },
+    {
+      "curriculum": "NC-2006",
+      "subject": "physics",
+      "format": "physics",
+      "_topics": "Topic numbers and titles follow the textbook contents; the syllabus document does not number them. 'weight' is the syllabus percentage.",
+      "document": {
+        "file": "official/curriculum_phys_slos_2024.pdf",
+        "title": "Physics curriculum IX-X with SLOs (BISE Peshawar copy of National Curriculum 2006)",
+        "url": "https://bisep.edu.pk/downloads/ssc/ModelPapers2024/Curriculum_of_Physics_IX-X_along_with_SLOs.pdf",
+        "publisher": "Ministry of Education, Government of Pakistan; distributed by BISE Peshawar"
+      },
+      "chapters": [
+        {
+          "class": 9,
+          "number": 1,
+          "title": "Physical Quantities and Measurement",
+          "weight": 6,
+          "topics": [
+            [
+              "1.1",
+              "Introduction to physics"
+            ],
+            [
+              "1.2",
+              "Physical quantities"
+            ],
+            [
+              "1.3",
+              "International system of units"
+            ],
+            [
+              "1.4",
+              "Standard form and scientific notation"
+            ],
+            [
+              "1.5",
+              "Prefixes (multiples and submultiples)"
+            ],
+            [
+              "1.6",
+              "Measuring instruments"
+            ],
+            [
+              "1.7",
+              "Significant figures"
+            ]
+          ]
+        },
+        {
+          "class": 9,
+          "number": 2,
+          "title": "Kinematics",
+          "weight": 6,
+          "topics": [
+            [
+              "2.1",
+              "Rest and motion"
+            ],
+            [
+              "2.2",
+              "Scalars and vectors"
+            ],
+            [
+              "2.3",
+              "Terms associated with motion"
+            ],
+            [
+              "2.4",
+              "Graphical analysis of motion"
+            ],
+            [
+              "2.5",
+              "Equations of motion"
+            ],
+            [
+              "2.6",
+              "Motion due to gravity"
+            ]
+          ]
+        },
+        {
+          "class": 9,
+          "number": 3,
+          "title": "Dynamics",
+          "weight": 7,
+          "topics": [
+            [
+              "3.1",
+              "Force"
+            ],
+            [
+              "3.2",
+              "Newton's laws of motion"
+            ],
+            [
+              "3.3",
+              "Weight"
+            ],
+            [
+              "3.4",
+              "Momentum"
+            ],
+            [
+              "3.5",
+              "Friction"
+            ],
+            [
+              "3.6",
+              "Connected bodies"
+            ],
+            [
+              "3.7",
+              "Uniform circular motion"
+            ]
+          ]
+        },
+        {
+          "class": 9,
+          "number": 4,
+          "title": "Turning Effect of Forces",
+          "weight": 6,
+          "topics": [
+            [
+              "4.1",
+              "Force diagrams"
+            ],
+            [
+              "4.2",
+              "Addition of forces"
+            ],
+            [
+              "4.3",
+              "Resolution of forces"
+            ],
+            [
+              "4.4",
+              "Centre of mass"
+            ],
+            [
+              "4.5",
+              "Moment of a force (torque)"
+            ],
+            [
+              "4.6",
+              "Couple"
+            ],
+            [
+              "4.7",
+              "Equilibrium"
+            ],
+            [
+              "4.8",
+              "Stability"
+            ]
+          ]
+        },
+        {
+          "class": 9,
+          "number": 5,
+          "title": "Gravitation",
+          "weight": 5,
+          "topics": [
+            [
+              "5.1",
+              "Law of universal gravitation"
+            ],
+            [
+              "5.2",
+              "Mass of earth"
+            ],
+            [
+              "5.3",
+              "Gravitational field"
+            ],
+            [
+              "5.4",
+              "Variation of g with altitude"
+            ],
+            [
+              "5.5",
+              "Motion of artificial satellites"
+            ]
+          ]
+        },
+        {
+          "class": 9,
+          "number": 6,
+          "title": "Work and Energy",
+          "weight": 5,
+          "topics": [
+            [
+              "6.1",
+              "Work"
+            ],
+            [
+              "6.2",
+              "Energy and its forms"
+            ],
+            [
+              "6.3",
+              "Kinetic energy"
+            ],
+            [
+              "6.4",
+              "Potential energy"
+            ],
+            [
+              "6.5",
+              "Energy conversion and conservation"
+            ],
+            [
+              "6.6",
+              "Major sources of energy"
+            ],
+            [
+              "6.7",
+              "Efficiency"
+            ],
+            [
+              "6.8",
+              "Power"
+            ]
+          ]
+        },
+        {
+          "class": 9,
+          "number": 7,
+          "title": "Properties of Matter",
+          "weight": 5,
+          "topics": [
+            [
+              "7.1",
+              "Kinetic molecular model of matter"
+            ],
+            [
+              "7.2",
+              "Density"
+            ],
+            [
+              "7.3",
+              "Pressure"
+            ],
+            [
+              "7.4",
+              "Atmospheric pressure"
+            ],
+            [
+              "7.5",
+              "Pascal's principle"
+            ],
+            [
+              "7.6",
+              "Liquid pressure"
+            ],
+            [
+              "7.7",
+              "Upthrust and buoyancy"
+            ],
+            [
+              "7.8",
+              "Archimedes' principle"
+            ],
+            [
+              "7.9",
+              "Elasticity"
+            ],
+            [
+              "7.10",
+              "Stress, strain and Young's modulus"
+            ]
+          ]
+        },
+        {
+          "class": 9,
+          "number": 8,
+          "title": "Thermal Properties of Matter",
+          "weight": 6,
+          "topics": [
+            [
+              "8.1",
+              "Temperature"
+            ],
+            [
+              "8.2",
+              "Heat"
+            ],
+            [
+              "8.3",
+              "Measurement of temperature"
+            ],
+            [
+              "8.4",
+              "Thermal expansion"
+            ],
+            [
+              "8.5",
+              "Heat capacity"
+            ],
+            [
+              "8.6",
+              "Latent heat"
+            ],
+            [
+              "8.7",
+              "Evaporation"
+            ]
+          ]
+        },
+        {
+          "class": 9,
+          "number": 9,
+          "title": "Transfer of Heat",
+          "weight": 4,
+          "topics": [
+            [
+              "9.1",
+              "Conduction of heat"
+            ],
+            [
+              "9.2",
+              "Thermal conductivity"
+            ],
+            [
+              "9.3",
+              "Convection of heat"
+            ],
+            [
+              "9.4",
+              "Radiation of heat"
+            ],
+            [
+              "9.5",
+              "Greenhouse effect and global warming"
+            ]
+          ]
+        },
+        {
+          "class": 10,
+          "number": 10,
+          "title": "Simple Harmonic Motion and Waves",
+          "weight": 5,
+          "topics": [
+            [
+              "10.1",
+              "Oscillation or vibration"
+            ],
+            [
+              "10.2",
+              "Simple harmonic motion"
+            ],
+            [
+              "10.3",
+              "Motion of a mass attached to a spring"
+            ],
+            [
+              "10.4",
+              "Simple pendulum"
+            ],
+            [
+              "10.5",
+              "Damping"
+            ],
+            [
+              "10.6",
+              "Nature of waves and their types"
+            ],
+            [
+              "10.7",
+              "Properties of waves"
+            ]
+          ]
+        },
+        {
+          "class": 10,
+          "number": 11,
+          "title": "Sound",
+          "weight": 5,
+          "topics": [
+            [
+              "11.1",
+              "Sound waves"
+            ],
+            [
+              "11.2",
+              "Characteristics of sound"
+            ],
+            [
+              "11.3",
+              "Sound intensity"
+            ],
+            [
+              "11.4",
+              "Speed of sound"
+            ],
+            [
+              "11.5",
+              "Reflection of sound and echo"
+            ],
+            [
+              "11.6",
+              "Acoustics"
+            ],
+            [
+              "11.7",
+              "Audible frequency range"
+            ]
+          ]
+        },
+        {
+          "class": 10,
+          "number": 12,
+          "title": "Geometrical Optics",
+          "weight": 5,
+          "topics": [
+            [
+              "12.1",
+              "Reflection of light"
+            ],
+            [
+              "12.2",
+              "Spherical mirrors"
+            ],
+            [
+              "12.3",
+              "The mirror equation"
+            ],
+            [
+              "12.4",
+              "Refraction of light"
+            ],
+            [
+              "12.5",
+              "Total internal reflection"
+            ],
+            [
+              "12.6",
+              "Refraction through a prism"
+            ],
+            [
+              "12.7",
+              "Lenses"
+            ],
+            [
+              "12.8",
+              "Lens equation"
+            ],
+            [
+              "12.9",
+              "The human eye"
+            ],
+            [
+              "12.10",
+              "Angular magnification and simple microscope"
+            ],
+            [
+              "12.11",
+              "Compound microscope"
+            ],
+            [
+              "12.12",
+              "Telescope"
+            ]
+          ]
+        },
+        {
+          "class": 10,
+          "number": 13,
+          "title": "Electrostatics",
+          "weight": 6,
+          "topics": [
+            [
+              "13.1",
+              "Electric charge"
+            ],
+            [
+              "13.2",
+              "Electrostatic induction"
+            ],
+            [
+              "13.3",
+              "Electroscope"
+            ],
+            [
+              "13.4",
+              "Coulomb's law"
+            ],
+            [
+              "13.5",
+              "Electric field and its intensity"
+            ],
+            [
+              "13.6",
+              "Electrostatic potential"
+            ],
+            [
+              "13.7",
+              "Applications of electrostatics"
+            ],
+            [
+              "13.8",
+              "Dangers of static charge"
+            ],
+            [
+              "13.9",
+              "Capacitors and capacitance"
+            ],
+            [
+              "13.10",
+              "Different types of capacitors"
+            ],
+            [
+              "13.11",
+              "Combination of capacitors"
+            ]
+          ]
+        },
+        {
+          "class": 10,
+          "number": 14,
+          "title": "Current Electricity",
+          "weight": 7,
+          "topics": [
+            [
+              "14.1",
+              "Electric current"
+            ],
+            [
+              "14.2",
+              "Potential difference and emf"
+            ],
+            [
+              "14.3",
+              "Ohm's law"
+            ],
+            [
+              "14.4",
+              "Resistance, series and parallel combinations"
+            ],
+            [
+              "14.5",
+              "I-V characteristics of ohmic and non-ohmic conductors"
+            ],
+            [
+              "14.6",
+              "Electrical power and Joule's law"
+            ],
+            [
+              "14.7",
+              "Use of circuit components"
+            ],
+            [
+              "14.8",
+              "Electric measuring instruments"
+            ],
+            [
+              "14.9",
+              "Direct and alternating current"
+            ],
+            [
+              "14.10",
+              "House circuits"
+            ],
+            [
+              "14.11",
+              "Electrical safety"
+            ],
+            [
+              "14.12",
+              "Dangers of electricity"
+            ]
+          ]
+        },
+        {
+          "class": 10,
+          "number": 15,
+          "title": "Electromagnetism",
+          "weight": 7,
+          "topics": [
+            [
+              "15.1",
+              "Magnetic effect of a steady current"
+            ],
+            [
+              "15.2",
+              "Force on a current carrying conductor in a magnetic field"
+            ],
+            [
+              "15.3",
+              "Turning effect on a current carrying coil"
+            ],
+            [
+              "15.4",
+              "D.C. motor"
+            ],
+            [
+              "15.5",
+              "Electromagnetic induction"
+            ],
+            [
+              "15.6",
+              "A.C. generator"
+            ],
+            [
+              "15.7",
+              "Mutual induction"
+            ],
+            [
+              "15.8",
+              "Transformer"
+            ]
+          ]
+        },
+        {
+          "class": 10,
+          "number": 16,
+          "title": "Introductory Electronics",
+          "weight": 5,
+          "topics": [
+            [
+              "16.1",
+              "Thermionic emission"
+            ],
+            [
+              "16.2",
+              "Electron gun"
+            ],
+            [
+              "16.3",
+              "Cathode rays and their deflection"
+            ],
+            [
+              "16.4",
+              "Cathode ray oscilloscope"
+            ],
+            [
+              "16.5",
+              "Introduction to electronics"
+            ],
+            [
+              "16.6",
+              "Analogue and digital electronics"
+            ],
+            [
+              "16.7",
+              "Logic gates"
+            ]
+          ]
+        },
+        {
+          "class": 10,
+          "number": 17,
+          "title": "Information and Communication Technology",
+          "weight": 5,
+          "topics": [
+            [
+              "17.1",
+              "Components of ICT"
+            ],
+            [
+              "17.2",
+              "Flow of information"
+            ],
+            [
+              "17.3",
+              "Telecommunication devices"
+            ],
+            [
+              "17.4",
+              "Internet and email"
+            ],
+            [
+              "17.5",
+              "Information storage devices"
+            ],
+            [
+              "17.6",
+              "Word processing"
+            ],
+            [
+              "17.7",
+              "Handling information"
+            ]
+          ]
+        },
+        {
+          "class": 10,
+          "number": 18,
+          "title": "Radioactivity",
+          "weight": 5,
+          "topics": [
+            [
+              "18.1",
+              "Atom and atomic nucleus"
+            ],
+            [
+              "18.2",
+              "Natural radioactivity"
+            ],
+            [
+              "18.3",
+              "Nuclear transmutations"
+            ],
+            [
+              "18.4",
+              "Half life"
+            ],
+            [
+              "18.5",
+              "Radioisotopes"
+            ],
+            [
+              "18.6",
+              "Nuclear fission"
+            ],
+            [
+              "18.7",
+              "Nuclear fusion"
+            ],
+            [
+              "18.8",
+              "Background radiation"
+            ],
+            [
+              "18.9",
+              "Hazards and safety measures"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "textbooks": [
+    {
+      "key": "chemistry-9-kptbb",
+      "class": 9,
+      "subject": "chemistry",
+      "curriculum": "NC-2006",
+      "title": "A Textbook of Chemistry, Grade IX",
+      "publisher": "Khyber Pakhtunkhwa Textbook Board, Peshawar",
+      "academic_year": "2023-24",
+      "noc": "DCTE NOC No. 1180-82/F.03/Vol-I/Chemistry-9th dated 15-02-2018",
+      "file": "textbooks/chemistry_9_kptbb.pdf",
+      "source_url": "https://awazeinqilab.com/chemistry-book-for-9th-class-kpk-textbooks-pdf/",
+      "provenance": "third_party",
+      "license_note": "Third-party scan of a KPTBB textbook. All rights reserved by the publisher. For local personal use; do not redistribute.",
+      "page_offset": 6,
+      "transcriptions": [
+        {
+          "pdf_page": 249,
+          "file": "textbooks/chemistry_9_page_243.txt"
+        },
+        {
+          "pdf_page": 250,
+          "file": "textbooks/chemistry_9_page_244.txt"
+        }
+      ],
+      "_transcription_note": "Printed pages 243 and 244 were typed from the page images because OCR dropped the arrows and parts of several equations (it turned a displacement reaction into a reversed one). The heading 'vi. Displacement Reaction' is faint under the watermark and was read from its visible letters.",
+      "chapters": [
+        {
+          "number": 1,
+          "start": 1,
+          "end": 39
+        },
+        {
+          "number": 2,
+          "start": 40,
+          "end": 62
+        },
+        {
+          "number": 3,
+          "start": 63,
+          "end": 90
+        },
+        {
+          "number": 4,
+          "start": 91,
+          "end": 120
+        },
+        {
+          "number": 5,
+          "start": 121,
+          "end": 151
+        },
+        {
+          "number": 6,
+          "start": 152,
+          "end": 181
+        },
+        {
+          "number": 7,
+          "start": 182,
+          "end": 217
+        },
+        {
+          "number": 8,
+          "start": 218,
+          "end": 248
+        }
+      ],
+      "back_matter": {
+        "glossary": 249,
+        "index": 259
+      }
+    },
+    {
+      "key": "chemistry-10-kptbb",
+      "class": 10,
+      "subject": "chemistry",
+      "curriculum": "NC-2006",
+      "title": "A Textbook of Chemistry, Grade X",
+      "publisher": "Leading Books Publishers, Peshawar, for the Khyber Pakhtunkhwa Textbook Board",
+      "academic_year": "2024-25",
+      "noc": "DCTE NOC No. 6455-58/F.03/Vol-I/Chemistry-X(LBP) dated 04-12-2018",
+      "file": "textbooks/chemistry_10_kptbb.pdf",
+      "source_url": "https://awazeinqilab.com/chemistry-book-for-10th-class-kpk-textbooks-board-pdf/",
+      "provenance": "third_party",
+      "license_note": "Third-party scan of a KPTBB textbook. All rights reserved by the publisher. For local personal use; do not redistribute.",
+      "page_offset": 5,
+      "chapters": [
+        {
+          "number": 9,
+          "start": 1,
+          "end": 20
+        },
+        {
+          "number": 10,
+          "start": 21,
+          "end": 48
+        },
+        {
+          "number": 11,
+          "start": 49,
+          "end": 74
+        },
+        {
+          "number": 12,
+          "start": 75,
+          "end": 100
+        },
+        {
+          "number": 13,
+          "start": 101,
+          "end": 125
+        },
+        {
+          "number": 14,
+          "start": 126,
+          "end": 156
+        },
+        {
+          "number": 15,
+          "start": 157,
+          "end": 186
+        },
+        {
+          "number": 16,
+          "start": 187,
+          "end": 212
+        }
+      ],
+      "back_matter": {
+        "mcq_answers": 213,
+        "glossary": 214,
+        "index": 222
+      },
+      "exercise_answer_key": {
+        "note": "Transcribed from the 'MCQs Answers' table on page 213 of the textbook.",
+        "suspect": {
+          "9-5": "The printed key says A (forward direction) for a very small Kc, which contradicts the usual rule. Check with a teacher.",
+          "9-7": "The printed key says D (reverse direction) for a very large Kc; a large Kc normally favours the forward direction. Check with a teacher.",
+          "15-4": "The printed key says A (HCl); chlorine bleaches in the presence of water (B). Check with a teacher."
+        },
+        "units": {
+          "9": "dcdcacdddc",
+          "10": "ccdccbdcbb",
+          "11": "bbccbcbabd",
+          "12": "caccbcdcdb",
+          "13": "ccccccdcdb",
+          "14": "cbbdcbddcd",
+          "15": "dddaacdaba",
+          "16": "abdbcdddcc"
+        }
+      }
+    },
+    {
+      "key": "physics-9-kptbb",
+      "class": 9,
+      "subject": "physics",
+      "curriculum": "NC-2006",
+      "title": "A Textbook of Physics, Grade IX",
+      "publisher": "Khyber Pakhtunkhwa Textbook Board, Peshawar",
+      "academic_year": "2026-27",
+      "noc": "DCTE letter No. 1090-92/F.03/Vol-I/Physics-9th dated 09-02-2018",
+      "file": "textbooks/physics_9_kptbb.pdf",
+      "source_url": "https://awazeinqilab.com/physics-book-for-9th-class-kpk-textbooks-pdf/",
+      "provenance": "third_party",
+      "license_note": "Third-party scan of a KPTBB textbook. All rights reserved by the publisher. For local personal use; do not redistribute.",
+      "page_offset": 8,
+      "transcriptions": [
+        {
+          "pdf_page": 72,
+          "file": "textbooks/physics_9_page_064.txt"
+        },
+        {
+          "pdf_page": 73,
+          "file": "textbooks/physics_9_page_065.txt"
+        }
+      ],
+      "_scan_note": "The scan at source_url lacks printed pages 64 and 65. The local file has them added after PDF page 71, with typed text. With the scan as downloaded, add offset_changes: from_pdf 72, offset 6, and remove transcriptions.",
+      "chapters": [
+        {
+          "number": 1,
+          "start": 1,
+          "end": 28
+        },
+        {
+          "number": 2,
+          "start": 29,
+          "end": 59
+        },
+        {
+          "number": 3,
+          "start": 60,
+          "end": 98
+        },
+        {
+          "number": 4,
+          "start": 99,
+          "end": 128
+        },
+        {
+          "number": 5,
+          "start": 129,
+          "end": 147
+        },
+        {
+          "number": 6,
+          "start": 148,
+          "end": 170
+        },
+        {
+          "number": 7,
+          "start": 171,
+          "end": 196
+        },
+        {
+          "number": 8,
+          "start": 197,
+          "end": 232
+        },
+        {
+          "number": 9,
+          "start": 233,
+          "end": 251
+        }
+      ],
+      "back_matter": {
+        "answers": 252,
+        "glossary": 255
+      }
+    },
+    {
+      "key": "physics-10-kptbb",
+      "class": 10,
+      "subject": "physics",
+      "curriculum": "NC-2006",
+      "title": "A Textbook of Physics, Grade X",
+      "publisher": "Leading Books Publishers, Peshawar, for the Khyber Pakhtunkhwa Textbook Board",
+      "academic_year": "2025-26",
+      "noc": "DCTE NOC No. 6498-6500/F.03/Vol-I/Physics-X(LBP) dated 05-12-2018",
+      "file": "textbooks/physics_10_kptbb.pdf",
+      "source_url": "https://awazeinqilab.com/physics-book-for-10th-class-kpk-textbooks-board-pdf/",
+      "provenance": "third_party",
+      "license_note": "Third-party scan of a KPTBB textbook. All rights reserved by the publisher. For local personal use; do not redistribute.",
+      "page_offset": 5,
+      "chapters": [
+        {
+          "number": 10,
+          "start": 1,
+          "end": 26
+        },
+        {
+          "number": 11,
+          "start": 27,
+          "end": 51
+        },
+        {
+          "number": 12,
+          "start": 52,
+          "end": 103
+        },
+        {
+          "number": 13,
+          "start": 104,
+          "end": 132
+        },
+        {
+          "number": 14,
+          "start": 133,
+          "end": 168
+        },
+        {
+          "number": 15,
+          "start": 169,
+          "end": 195
+        },
+        {
+          "number": 16,
+          "start": 196,
+          "end": 212
+        },
+        {
+          "number": 17,
+          "start": 213,
+          "end": 233
+        },
+        {
+          "number": 18,
+          "start": 234,
+          "end": 260
+        }
+      ],
+      "back_matter": {
+        "glossary": 261,
+        "answers": 267
+      }
+    }
+  ],
+  "extra_documents": [
+    {
+      "file": "official/c9_tos_2023.pdf",
+      "kind": "tos",
+      "class": 9,
+      "year": 2023,
+      "title": "Table of Specification, Chemistry 9th (2022-23)",
+      "url": "https://bisep.edu.pk/downloads/ssc/ModelPapers2023/SSC%209th%20-%20TOS%20-%20Chemistry%20-%202022-23.pdf"
+    },
+    {
+      "file": "official/c10_tos_2024.pdf",
+      "kind": "tos",
+      "class": 10,
+      "year": 2024,
+      "title": "Table of Specification, Chemistry 10th (2024)",
+      "url": "https://bisep.edu.pk/downloads/ssc/ModelPapers2024/Table_of_Specification_Chemistry_10TH.pdf"
+    },
+    {
+      "file": "official/p9_tos_2023.pdf",
+      "kind": "tos",
+      "class": 9,
+      "subject": "physics",
+      "year": 2023,
+      "title": "Table of Specification, Physics 9th (2022-23)",
+      "url": "https://bisep.edu.pk/downloads/ssc/ModelPapers2023/SSC%209th%20-%20TOS%20-%20Physics%20-%202022-23.pdf"
+    },
+    {
+      "file": "official/p10_tos_2024.pdf",
+      "kind": "tos",
+      "class": 10,
+      "subject": "physics",
+      "year": 2024,
+      "title": "Table of Specification, Physics 10th (2024)",
+      "url": "https://bisep.edu.pk/downloads/ssc/ModelPapers2024/Tos_Physics_10th.pdf"
+    }
+  ]
+}

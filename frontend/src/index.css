@@ -1,0 +1,130 @@
+@import "tailwindcss";
+@import "@fontsource-variable/manrope";
+
+@theme {
+  --font-sans: "Manrope Variable", system-ui, "Segoe UI", sans-serif;
+
+  /* A violet brand with a warm accent; each part of the app also has its own colour (--tone-*). */
+  --color-brand-50: #f2f0ff;
+  --color-brand-100: #e7e3ff;
+  --color-brand-600: #5b4bdb;
+  --color-brand-700: #5444d4;
+  --color-brand-800: #3f31a8;
+  --color-accent: #f59e0b;
+
+  --color-slate-50: #f5f6fc;
+  --color-slate-100: #eceef8;
+  --color-slate-200: #dfe2f0;
+  --color-slate-300: #cbd0e3;
+  --color-slate-500: #636a82;
+  --color-slate-600: #525a72;
+  --color-slate-700: #343b54;
+  --color-slate-900: #14192d;
+}
+
+:root {
+  --tone-ask: #7c5cff;
+  --tone-practice: #10a875;
+  --tone-papers: #0b8fd9;
+  --tone-mock: #f26b1d;
+  --tone-progress: #e5408f;
+  --tone-saved: #d9a406;
+}
+
+/*
+ * Dark mode redefines the palette, so every screen follows without its own dark classes.
+ * Greys are inverted; status colours become dark backgrounds with light text.
+ */
+html.dark {
+  color-scheme: dark;
+  --surface: #171a26;
+
+  --color-slate-50: #0e1019;
+  --color-slate-100: #1f2331;
+  --color-slate-200: #2a2f40;
+  --color-slate-300: #3b4256;
+  --color-slate-500: #959cb2;
+  --color-slate-600: #b0b6c8;
+  --color-slate-700: #cbd0de;
+  --color-slate-800: #dde0ea;
+  --color-slate-900: #eaecf3;
+
+  --color-brand-50: #1c1a3f;
+  --color-brand-100: #292563;
+  --color-brand-600: #8f83ff;
+  --color-brand-800: #c4bdff;
+
+  --color-sky-50: #112431;
+  --color-sky-200: #234a63;
+  --color-sky-900: #bfe3f7;
+
+  --color-amber-50: #2a2312;
+  --color-amber-100: #3b3015;
+  --color-amber-300: #6a5620;
+  --color-amber-800: #f1cd6b;
+  --color-amber-900: #f3dc9b;
+
+  --color-green-50: #12261a;
+  --color-green-100: #173522;
+  --color-green-300: #2a5f3c;
+  --color-green-700: #7fd8a0;
+  --color-green-800: #a5e6bd;
+  --color-green-900: #bdeccd;
+
+  --color-red-50: #2c1717;
+  --color-red-100: #3f1d1d;
+  --color-red-300: #7a3232;
+  --color-red-700: #f29b9b;
+  --color-red-800: #f6b4b4;
+  --color-red-900: #f8c6c6;
+}
+
+/* "white" is both a surface and button text, so only surfaces are changed. */
+html.dark .bg-white { background-color: var(--surface); }
+html.dark .hover\:bg-brand-800:hover { background-color: #7a6cf0; }
+html.dark .bg-slate-900 { background-color: #000; color: #fff; }
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand-600);
+  outline-offset: 2px;
+}
+
+/* A slim, rounded scroll bar that follows the theme. */
+* { scrollbar-width: thin; scrollbar-color: var(--color-slate-300) transparent; }
+*::-webkit-scrollbar { width: 10px; height: 10px; }
+*::-webkit-scrollbar-track { background: transparent; }
+*::-webkit-scrollbar-thumb {
+  background-color: var(--color-slate-300);
+  border-radius: 999px;
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+*::-webkit-scrollbar-thumb:hover { background-color: var(--color-brand-600); background-clip: content-box; }
+*::-webkit-scrollbar-corner { background: transparent; }
+
+/* A row that scrolls sideways without showing its bar. */
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* A field drawn inside a framed box: the frame shows the focus, so the field itself has no outline. */
+.bare-field:focus-visible { outline: none; }
+
+button, summary, label, select { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+
+/* Answer text */
+.prose-answer p { margin: 0 0 0.75rem; line-height: 1.7; }
+.prose-answer ul { list-style: disc; padding-left: 1.4rem; margin: 0 0 0.75rem; }
+.prose-answer ol { list-style: decimal; padding-left: 1.4rem; margin: 0 0 0.75rem; }
+.prose-answer li { margin-bottom: 0.35rem; line-height: 1.65; }
+.prose-answer h1, .prose-answer h2, .prose-answer h3 { font-weight: 600; margin: 0.75rem 0 0.4rem; }
+.prose-answer strong { font-weight: 600; }
+.prose-answer > :last-child { margin-bottom: 0; }
+
+@media print {
+  nav, header { display: none; }
+}
