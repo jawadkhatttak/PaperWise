@@ -19,7 +19,8 @@ papers, then practise until it sticks.
 [Features](#-features) · [Screenshots](#-screenshots) · [Try it](#-trying-it-yourself) · [AI pipeline](#-the-ai-pipeline) · [Tech stack](#-tech-stack) · [Get started](#-getting-started) ·
 [Add content](#-adding-content) · [Docs](#-documentation)
 
-<!-- DEMO VIDEO: drag the .mp4 into GitHub's editor and paste the link it gives you on the line below. -->
+
+https://github.com/jawadkhatttak/PaperWise/releases/download/v1.0-demo/lv_0_20261211154042.mp4
 
 </div>
 
