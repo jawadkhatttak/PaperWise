@@ -20,7 +20,11 @@ papers, then practise until it sticks.
 [Add content](#-adding-content) · [Docs](#-documentation)
 
 
-https://github.com/jawadkhatttak/PaperWise/releases/download/v1.0-demo/lv_0_20261211154042.mp4
+
+
+https://github.com/user-attachments/assets/37aea3f1-4730-4fbb-aac9-34310146c19e
+
+
 
 </div>
 
