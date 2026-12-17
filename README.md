@@ -33,6 +33,17 @@ https://github.com/user-attachments/assets/37aea3f1-4730-4fbb-aac9-34310146c19e
 > Pakhtunkhwa Textbook Board. **This repository holds the code only**: textbooks, examination papers,
 > transcribed questions and evaluation sets are not included, because they belong to others.
 
+> ### Not a tutorial project: built for a real exam, with real exam material
+> PaperWise is not a generic "chat with your PDF" demo. It is built around one concrete problem: a Class 9/10 student in Peshawar has a textbook, years of board papers and nobody to connect the two. It ties them together:
+>
+> - **Answers cite the exact textbook page.** Page numbers and past-paper references come from the database, never from the model, and a citation that matches no retrieved passage is removed.
+> - **It knows the exam.** It shows how often a topic was asked in past BISE papers, in which years and for how many marks, then runs timed mock exams in the board's 65-mark, 180-minute pattern.
+> - **It measures itself.** The right textbook page is in the top 3 results for **96.0%** of 101 development questions, and the calculator solves **95.2%** of 21 chemistry numericals. Both figures come from small sets, and the README says so.
+> - **It fails safely.** With no AI key or a failing provider it quotes the textbook instead of inventing an answer. Transcribed past-paper questions stay *unreviewed* until a person approves them.
+> - **It is tested like software, not a notebook:** 266 backend and 37 frontend automated tests, Alembic migrations and a documented architecture.
+>
+> It runs entirely on one student's computer: no accounts, and progress stays in the browser.
+
 ## 🎯 What is PaperWise?
 
 Students preparing for the board exams usually have a textbook, a pile of past papers and no one to ask.
